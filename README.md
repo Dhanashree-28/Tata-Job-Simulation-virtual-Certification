@@ -1,2 +1,2 @@
 # Tata-Job-Simulation-virtual-Certification
-Analysed customer financial data to identify delinquency risk factors using GenAI-assisted EDA and proposed a Decision Tree-based risk assessment approach. Designed an AI-driven collections strategy with automated interventions, ethical AI guardrails, and performance monitoring recommendations
+"The Tata virtual experience was more focused on understanding business requirements and communicating insights to executives. I analyzed the data, identified key trends, and prepared recommendations in a report format rather than developing a complete dashboard."
